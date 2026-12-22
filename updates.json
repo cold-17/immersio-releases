@@ -46,6 +46,11 @@
           "version": "0.13.0",
           "update_link": "https://github.com/cold-17/immersio-releases/releases/download/v0.13.0/immersio-0.13.0.xpi",
           "update_hash": "sha256:7e5079eb0bbbd4c7f0040ff9a83bd1665d177ad0440edf698e2e21fa95862226"
+        },
+        {
+          "version": "0.14.0",
+          "update_link": "https://github.com/cold-17/immersio-releases/releases/download/v0.14.0/immersio-0.14.0.xpi",
+          "update_hash": "sha256:886d5b404a75b45cd306aa7fd65f8e8cea3cbefb9c3b095bfeda8ed3fdc3c997"
         }
       ]
     }
