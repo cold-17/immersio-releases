@@ -3,11 +3,6 @@
     "immersio@cold-17.github": {
       "updates": [
         {
-          "version": "0.17.0",
-          "update_link": "https://github.com/cold-17/immersio-releases/releases/download/v0.17.0/immersio-0.17.0.xpi",
-          "update_hash": "sha256:5a74de61c0fe9320ba6c2d0c3c6eef473b763d78db060e5c4dd8cb8fd93b1500"
-        },
-        {
           "version": "0.17.1",
           "update_link": "https://github.com/cold-17/immersio-releases/releases/download/v0.17.1/immersio-0.17.1.xpi",
           "update_hash": "sha256:948005009e683a605ef203cc1b4349d9cbe26637aa4d74e0317b8c8671087783"
@@ -51,6 +46,11 @@
           "version": "0.25.0",
           "update_link": "https://github.com/cold-17/immersio-releases/releases/download/v0.25.0/immersio-0.25.0.xpi",
           "update_hash": "sha256:c73f22e94e6e1336298a9c80a4df0f24cd803cd2a2934b953c3b6c0db3978268"
+        },
+        {
+          "version": "0.26.0",
+          "update_link": "https://github.com/cold-17/immersio-releases/releases/download/v0.26.0/immersio-0.26.0.xpi",
+          "update_hash": "sha256:2c53aadefe607d3c33a17f56eb3ae1447f5069a3715c6df2e96b968061643896"
         }
       ]
     }
